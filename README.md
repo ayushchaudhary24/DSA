@@ -482,4 +482,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ayushchaudhary24/DSA/tree/master/0075-sort-colors) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ayushchaudhary24/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
