@@ -1,12 +1,21 @@
 class Solution {
 public:
     bool check(vector<int>& nums) {
-        int count = 0;
         int n = nums.size();
-        for(int i=0; i<n;i++){
-            if(nums[i]>nums[(i+1)%n]) count++;
+        if (n<1) return true;
+        for(int i=1; i<n;i++){
+            int num1 = nums[i-1];
+            int num2 = nums[i];
+            if(num1>num2){
+                for(int j=(i%n); j<n;j++){
+                    int num3 = nums[j];
+                    int num2 = nums[(j+1)%n];
+                    if(num3>num2) return false;
+
+                }
+                break;
+            }
         }
-        if(count<=1) return true;
-        return false;
+        return true;
     }
 };
