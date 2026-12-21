@@ -1,15 +1,14 @@
 class Solution {
 public:
     int missingNumber(vector<int>& nums) {
-        unordered_set<int> s(nums.begin(), nums.end());
+        sort(nums.begin(), nums.end());
+        nums.erase(unique(nums.begin(), nums.end()), nums.end());
         int n = nums.size();
-        int ans = n;
+
+        //range = [0,n]
         for(int i=0; i<n;i++){
-            if(!s.count(i)){
-                ans = i;
-                break;
-            }
+            if(nums[i]!=i) return i;
         }
-        return ans;
+        return n;
     }
 };
