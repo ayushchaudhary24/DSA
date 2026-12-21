@@ -2,16 +2,19 @@ class Solution {
 public:
     int maxProfit(vector<int>& prices) {
         int n = prices.size();
-        int max_arr[n];
-        max_arr[n-1] = 0;
+        int maxValue[n];
+        maxValue[n-1] = prices[n-1];
         for(int i=n-2; i>=0; i--){
-            max_arr[i] = max(max_arr[i+1], prices[i+1]);
+            maxValue[i] = max(prices[i], maxValue[i+1]);
         }
-        int result = 0;
+
+        int profit = 0;
         for(int i=0; i<n;i++){
-            int profit = max_arr[i] - prices[i];
-            result = max(result,profit);
+            int amount = maxValue[i] - prices[i];
+            profit = max(profit, amount);
         }
-        return result;
+
+        return profit;
+
     }
 };
