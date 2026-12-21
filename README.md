@@ -474,4 +474,12 @@
 | ------- |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/ayushchaudhary24/DSA/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ayushchaudhary24/DSA/tree/master/1971-find-if-path-exists-in-graph) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ayushchaudhary24/DSA/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ayushchaudhary24/DSA/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
