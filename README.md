@@ -15,6 +15,7 @@
 | [0042-trapping-rain-water](https://github.com/ayushchaudhary24/DSA/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/ayushchaudhary24/DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/ayushchaudhary24/DSA/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/ayushchaudhary24/DSA/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/ayushchaudhary24/DSA/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/ayushchaudhary24/DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/ayushchaudhary24/DSA/tree/master/0064-minimum-path-sum) |
@@ -143,6 +144,7 @@
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/ayushchaudhary24/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/ayushchaudhary24/DSA/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/ayushchaudhary24/DSA/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/ayushchaudhary24/DSA/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/ayushchaudhary24/DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/ayushchaudhary24/DSA/tree/master/0064-minimum-path-sum) |
@@ -247,6 +249,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/ayushchaudhary24/DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/ayushchaudhary24/DSA/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ayushchaudhary24/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/ayushchaudhary24/DSA/tree/master/0347-top-k-frequent-elements) |
