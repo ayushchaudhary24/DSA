@@ -1,29 +1,21 @@
+int t[201][10001];
 class Solution {
 public:
-    bool equalSum(vector<int>& nums, long n, long sum){
-        long t[n+1][sum+1];
-        for(int i=0; i<=sum;i++) t[0][i] = false;
-        for(int j= 0; j<=n; j++) t[j][0] = true;
+    bool canPartition(vector<int>& nums) {
+        int sum = accumulate(nums.begin(), nums.end(),0);
+        if(sum%2!=0) return false;
+        int w = sum/2;
+        int n = nums.size();
+        for(int i=0; i<=n; i++) t[i][0] = 0;
+        for(int j=0; j<=w; j++) t[0][j] = 0;
 
         for(int i=1; i<=n; i++){
-            for(int j = 1; j<=sum; j++){
-                if(nums[i-1]<=j){
-                    t[i][j] = t[i-1][j-nums[i-1]] || t[i-1][j];
-                }else t[i][j] = t[i-1][j];
+            for(int j=1; j<=w;j++){
+                if(nums[i-1]<=j) t[i][j] = max(nums[i-1]+t[i-1][j-nums[i-1]], t[i-1][j]);
+                else t[i][j] = t[i-1][j];
+                
             }
         }
-        return t[n][sum];
-    }
-    bool canPartition(vector<int>& nums) {
-        
-        long n = nums.size();
-        long sum = 0;
-        for(int i = 0; i<n;i++) sum+=nums[i];
-        if(sum%2!=0) return false;
-        else{
-            return equalSum(nums, n, sum/2);
-        }
-
-       
+        return t[n][w]==w;
     }
 };
